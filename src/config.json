@@ -1,0 +1,72 @@
+{
+    "brand": {
+        "name": "Destiny Plumbing",
+        "slogan": "Reliable Plumbers in Randburg and Surrounding Areas",
+        "logo": "https://destinyplumbing.co.za/wp-content/uploads/2022/09/download.png",
+        "colors": {
+            "primary": "#052463",
+            "secondary": "#116DFF",
+            "accent": "#DE1F26"
+        }
+    },
+    "contact": {
+        "phone": "+27 73 698 9277",
+        "email": "info@destinyplumbing.co.za",
+        "address": "17 Hugo St, Vandia Grove, Randburg, 2162, South Africa"
+    },
+    "services": [
+        {
+            "title": "Burst Pipes & Leak Detection",
+            "description": "Expert leak detection and rapid response for burst pipes to minimize water damage.",
+            "category": "Plumbing",
+            "icon": "Search",
+            "highlight": true
+        },
+        {
+            "title": "Geyser & Hot Water",
+            "description": "24/7 geyser troubleshooting, repairs, and replacements.",
+            "category": "Energy",
+            "icon": "Flame",
+            "dark": true
+        },
+        {
+            "title": "Blocked Drains & Cleaning",
+            "description": "Clear the blockage properly, and look at the likely cause so it doesn't happen again.",
+            "category": "Drainage",
+            "icon": "Droplets"
+        },
+        {
+            "title": "Emergency Plumbing",
+            "description": "Fast response for all urgent plumbing disasters across Randburg.",
+            "category": "Emergency",
+            "icon": "Clock"
+        },
+        {
+            "title": "Water Backup Solutions",
+            "description": "Municipal backup systems and JoJo Tank installation.",
+            "category": "Water",
+            "icon": "Wrench",
+            "accent": true
+        }
+    ],
+    "testimonials": [
+        {
+            "name": "Derek Reid",
+            "text": "Prince and his team did a great job sorting out our plumbing and electrical issues. Highly recommend them.",
+            "location": "Randburg",
+            "rating": 5
+        },
+        {
+            "name": "Fiona Lee",
+            "text": "I love working with Prince. He is punctual, clean and does his work with pride. He also is not pricey.",
+            "location": "Randburg",
+            "rating": 5
+        },
+        {
+            "name": "Anneline Marais",
+            "text": "Realy quick and affordable, Prince made time after hour call and resolved the problem. Will definately refer him.",
+            "location": "Randburg",
+            "rating": 5
+        }
+    ]
+}
